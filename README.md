@@ -1,2 +1,2 @@
 # banco-digital-poo-java
-O objetivo deste projeto prático hands-on é reforçar o conhecimento em Programação Orientada a Objetos (POO) em Java, através da implementação de um banco digital.
+***Projeto em constução**: O objetivo deste projeto prático hands-on será reforçar o conhecimento em Programação Orientada a Objetos (POO) em Java, através da implementação de um banco digital.
